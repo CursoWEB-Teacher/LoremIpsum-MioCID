@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+    --oro: #b8860b;
+    --oro-light: #d4af37;
+    --pergamino: #fdfaf1;
+    --grafito: #2c3e50;
+    --borde: #e0d7c6;
+    --acento-rojo: #8e2121;
+}
+
+body {
+    background-color: #f4f1ea;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--grafito);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
