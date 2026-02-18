@@ -7,7 +7,7 @@ import { map, firstValueFrom } from 'rxjs';
 })
 export class Lorem {
   private http = inject(HttpClient)
-  private readonly ASSET_URL = 'assets/79626136.txt'
+  private readonly ASSET_URL = './assets/79626136.txt'
 
   async getParagraphs(count: number, startFromBeginning: boolean): Promise<string[]> {
     const text = await firstValueFrom(this.http.get(this.ASSET_URL, {responseType:'text'}))
